@@ -37,6 +37,7 @@ _Support ongoing maintenance and curation via [GitHub Sponsors](https://github.c
 - [arXiv Physics](https://arxiv.org/archive/physics) – Open-access repository for physics preprints.
 - [Encyclopedia of Physics](https://plato.stanford.edu/) – Scholarly reference articles relevant to physical sciences.
 - [CODATA](https://www.codata.org/) – Internationally recommended values of physical constants.
+- [I'm Nene Physics Explainers](https://nene.im/why-is-the-sunset-red) – Interactive HTML5 physics labs covering Rayleigh scattering, orbital escape velocity, and lunar optics.
 
 ## Classical Physics
 
