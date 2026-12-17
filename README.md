@@ -112,6 +112,7 @@ _Support ongoing maintenance and curation via [GitHub Sponsors](https://github.c
 ## Learning Resources
 
 ### Tutorials
+- [AgentFEM Gallery](https://lab.haoming-luo.com/gallery/en.html) – Worked finite element exercises on waves, heat conduction, and elasticity with downloadable results and reference solutions.
 - [MIT OpenCourseWare Physics](https://ocw.mit.edu/courses/physics/) – Free university-level physics courses.
 - [Khan Academy Physics](https://www.khanacademy.org/science/physics) – Beginner-friendly physics tutorials.
 - [Physics LibreTexts](https://phys.libretexts.org/) – Open-access physics textbooks and learning modules.
