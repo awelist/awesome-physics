@@ -100,6 +100,7 @@ _Support ongoing maintenance and curation via [GitHub Sponsors](https://github.c
 - [FEniCS](https://fenicsproject.org/) – Open-source computing platform for PDE-based simulations.
 - [MOOSE Framework](https://mooseframework.inl.gov/) – Multiphysics simulation framework.
 - [Elmer FEM](https://www.csc.fi/web/elmer) – Finite element software for multiphysical problems.
+- [NoriBench](https://noribench.com/) – Interactive browser simulations of physics and chaos, including the double pendulum, wave interference, reaction-diffusion and orbital slingshots.
 
 ## Data, Repositories & Open Science
 
