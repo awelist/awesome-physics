@@ -120,6 +120,7 @@ _Support ongoing maintenance and curation via [GitHub Sponsors](https://github.c
 - [MIT OpenCourseWare Physics](https://ocw.mit.edu/courses/physics/) – Free university-level physics courses.
 - [Khan Academy Physics](https://www.khanacademy.org/science/physics) – Beginner-friendly physics tutorials.
 - [Physics LibreTexts](https://phys.libretexts.org/) – Open-access physics textbooks and learning modules.
+- [See The Atlas](https://seetheatlas.com/) – Interactive 3D physics and engineering simulations covering hydropower, mechanics, solar shading, thermodynamics, and waves.
 
 ### Guides
 
