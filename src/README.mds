@@ -70,6 +70,7 @@ toc = auto
     | - [Julia Physics Ecosystem](https://juliaphysics.github.io/) – High-performance physics packages written in Julia.
     | - [MATLAB](https://www.mathworks.com/products/matlab.html) – Numerical computing environment widely used in physics.
     | - [PETSc](https://petsc.org/) – Scalable solvers for large-scale scientific computation.
+    | - [PhysResearch](https://github.com/MS-AGI/PhysResearch) – Open-source computational physics framework combining built-in governing-equation residuals, neural and classical numerical solvers, symbolic equation input, inverse problems, equation discovery, and numerical verification across multiple computational backends.
   }
 
   section "Simulation & Modeling Tools" {
@@ -78,6 +79,8 @@ toc = auto
     | - [FEniCS](https://fenicsproject.org/) – Open-source computing platform for PDE-based simulations.
     | - [MOOSE Framework](https://mooseframework.inl.gov/) – Multiphysics simulation framework.
     | - [Elmer FEM](https://www.csc.fi/web/elmer) – Finite element software for multiphysical problems.
+    | - [Pairfold](https://luyan3.github.io/pairfold/) – Interactive quantum-optics simulator comparing Hong–Ou–Mandel interference from a single silicon microring and two independent photon-pair sources, with joint spectral amplitudes, heralded-state purity, phase controls, and numerical verification using QuTiP.
+    | - [NoriBench](https://noribench.com/) – Collection of interactive browser-based physics and chaos simulations covering mechanics, orbital dynamics, waves, fluids, reaction-diffusion, quantum physics, and statistical mechanics, with adjustable parameters and an accompanying 100-topic Atlas.
   }
 
   section "Data, Repositories & Open Science" {
